@@ -1,0 +1,19 @@
+apiVersion: corriedale/v1
+kind: Application
+metadata:
+  name: hello-web
+  title: Hello Web (OCI)
+public: true
+workloads:
+  web:
+    replicas: 1
+    artifacts:
+      - type: oci
+        image: localhost/corriedale-hello-web@sha256:af40bd794bc29c51f57200b0474b511ee4d541efe79349fee890dbd3e06b7206
+        port: 8080
+    resources:
+      cpu: 100m
+      memory: 64Mi
+    expose:
+      - name: web
+        protocol: http
