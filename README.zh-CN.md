@@ -28,16 +28,16 @@ Corriedale 是绵羊的一个品种。日语中的“羊雲”指的是一片片
 
 ## 技术资料
 
-以下资料记录了截至 2026 年 12 月 25 日的设计与测试情况。
+更新于 2026 年 12 月 26 日。建议先阅读[平台验证进度](platforms.zh-CN.md)了解适用范围，再查看[系统架构](architecture.zh-CN.md)。
 
 | 文档 | 内容 |
 | --- | --- |
 | [系统架构](architecture.zh-CN.md) | 六个 Fabric、执行权限、资源预留、名称解析与静态网站托管 |
-| [节点通信](network.zh-CN.md) | 候选地址管理及不同操作系统下的连接回退行为 |
-| [控制台与需要身份验证的 Wasm 应用](console.zh-CN.md) | 重启前后的资源预留和 HTTP 响应 |
-| [各平台的测试情况](platforms.zh-CN.md) | macOS、WSL2、Windows、Fedora 和面向 Gentoo 的构建验证 |
+| [节点通信](network.zh-CN.md) | 路径选择、三个 Agent 的离开与重新加入测试、后续评估 |
+| [控制台与需要身份验证的 Wasm 应用](console.zh-CN.md) | 解读仪表盘、认证执行、重启与资源回收 |
+| [各平台的测试情况](platforms.zh-CN.md) | 各系统的验证范围、RC6 独立评审和多主机测试计划 |
 | [故障恢复测试](recovery.zh-CN.md) | 停止 Agent 后恢复 HTTP 响应所需的时间 |
-| [执行权限与外部写入](authority.zh-CN.md) | 在独立原型中验证的数据一致性问题 |
+| [执行权限与外部写入](authority.zh-CN.md) | 执行代次、Raft 原型和防止重复写入 |
 
 ## Hello Web
 

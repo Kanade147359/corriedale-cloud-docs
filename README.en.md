@@ -28,16 +28,16 @@ Corriedale is a breed of sheep. The Japanese word *hitsujigumo* (羊雲) describ
 
 ## Technical notes
 
-These notes reflect the project as of December 25, 2026.
+Updated December 26, 2026. Start with [platform coverage](platforms.en.md) for the evidence and limits, then explore the [architecture](architecture.en.md).
 
 | Document | Coverage |
 | --- | --- |
 | [Architecture](architecture.en.md) | Six Fabrics, execution rights, reservations, naming, and static hosting |
-| [Networking](network.en.md) | Connection candidates and fallback behavior across operating systems |
-| [Console and authenticated Wasm](console.en.md) | Resource reservations and HTTP responses before and after a restart |
-| [Platform tests](platforms.en.md) | macOS, WSL2, Windows, Fedora, and Gentoo build targets |
+| [Networking](network.en.md) | Path selection, departure and rejoining in a three-Agent cluster, future tests |
+| [Console and authenticated Wasm](console.en.md) | Reading the dashboard, authenticated execution, restart and reservation recovery |
+| [Platform tests](platforms.en.md) | OS coverage, independent RC6 review, and planned multi-host tests |
 | [Recovery measurements](recovery.en.md) | Time to restore HTTP responses after stopping an Agent |
-| [Execution rights and external writes](authority.en.md) | Consistency questions explored in isolated prototypes |
+| [Execution rights and external writes](authority.en.md) | Execution generations, the Raft prototype, and duplicate writes |
 
 ## Hello Web
 

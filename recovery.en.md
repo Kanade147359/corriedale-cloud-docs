@@ -15,7 +15,7 @@ All three generations, including the initial run, returned the same BMP image. T
 
 The new execution took over the rendering task. It did not inherit memory or intermediate computation state from the stopped process.
 
-A separate RC6 test added a third Agent to an authenticated setup so that departures could be observed in the Console. At the time of this report, only the build and supporting tests had been confirmed. Three processes on one host share physical resources and cannot be counted as three machines' worth of capacity.
+A separate [RC6-based test](network.en.md) observed a holder leave and rejoin a cluster of three Agents on one Mac. The timing data above comes from the earlier build. Both experiments shared a single host rather than three independent machines.
 
 ## Interpreting the measurements
 

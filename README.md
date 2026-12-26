@@ -28,16 +28,16 @@ Corriedale（コリデール）は羊の品種の一つです。小さな雲が�
 
 ## 技術資料
 
-以下は2026年12月25日時点の記録です。
+2026年12月26日更新。まず[検証状況](platforms.md)で利用できる範囲を確認し、[全体構成](architecture.md)から各機能の説明に進めます。
 
 | 資料 | 内容 |
 | --- | --- |
 | [全体構成](architecture.md) | 6つのFabric、実行権と予約、名前解決、静的配信 |
-| [ノード間通信](network.md) | 接続候補の管理とOSによる挙動の差 |
-| [Consoleと認証付きWasm](console.md) | 再起動前後のCPU・メモリ予約とHTTP応答 |
-| [環境別の検証結果](platforms.md) | macOS、WSL2、Windows、Fedora、Gentoo向けの検証範囲 |
+| [ノード間通信](network.md) | 経路選択、3 Agentの離脱・再参加、今後の評価項目 |
+| [Consoleと認証付きWasm](console.md) | 管理画面の読み方、認証付き実行、再起動と予約回収 |
+| [環境別の検証結果](platforms.md) | OS別の検証範囲、RC6の独立レビュー、複数ホスト試験の計画 |
 | [障害復旧の測定](recovery.md) | Webアプリの停止から応答再開まで |
-| [実行権と外部書き込み](authority.md) | 独立した試作で検証した整合性の課題 |
+| [実行権と外部書き込み](authority.md) | 実行世代、Raftの試作、重複書き込みの防止 |
 
 ## Hello Web
 
