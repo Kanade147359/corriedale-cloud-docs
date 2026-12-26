@@ -1,5 +1,7 @@
 # Consoleで追う実行世代と予約の変化
 
+**日本語** · [English](console.en.md) · [简体中文](console.zh-CN.md)
+
 Corriedale Consoleは、AgentのREST APIを利用するWeb管理画面です。参加ノードやApplication、Jobの状態を確認したり、マニフェストからアプリを登録したりできます。
 
 実際の動きを見るため、macOS上に管理用と実行用のAgentを一つずつ起動し、認証を有効にしてWasmアプリを呼び出しました。実行用のAgentを再起動し、最後にアプリを停止します。

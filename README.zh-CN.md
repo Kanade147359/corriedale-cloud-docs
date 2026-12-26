@@ -26,18 +26,18 @@ Corriedale Cloud 是一个实验性的分布式云平台。参与者可以将个
 
 Corriedale 是绵羊的一个品种。日语中的“羊雲”指的是一片片小云朵散布在天空中，远看如同羊群。这个名字寄托了项目的构想，让一台台独立的设备共同组成一朵云。
 
-## 技术资料（日文）
+## 技术资料
 
 以下资料记录了截至 2026 年 12 月 25 日的设计与测试情况。
 
 | 文档 | 内容 |
 | --- | --- |
-| [系统架构](architecture.md) | 六个 Fabric、执行权限、资源预留、名称解析与静态网站托管 |
-| [节点通信](network.md) | 候选地址管理及不同操作系统下的连接回退行为 |
-| [控制台与需要身份验证的 Wasm 应用](console.md) | 重启前后的资源预留和 HTTP 响应 |
-| [各平台的测试情况](platforms.md) | macOS、WSL2、Windows、Fedora 和面向 Gentoo 的构建验证 |
-| [故障恢复测试](recovery.md) | 停止 Agent 后恢复 HTTP 响应所需的时间 |
-| [执行权限与外部写入](authority.md) | 在独立原型中验证的数据一致性问题 |
+| [系统架构](architecture.zh-CN.md) | 六个 Fabric、执行权限、资源预留、名称解析与静态网站托管 |
+| [节点通信](network.zh-CN.md) | 候选地址管理及不同操作系统下的连接回退行为 |
+| [控制台与需要身份验证的 Wasm 应用](console.zh-CN.md) | 重启前后的资源预留和 HTTP 响应 |
+| [各平台的测试情况](platforms.zh-CN.md) | macOS、WSL2、Windows、Fedora 和面向 Gentoo 的构建验证 |
+| [故障恢复测试](recovery.zh-CN.md) | 停止 Agent 后恢复 HTTP 响应所需的时间 |
+| [执行权限与外部写入](authority.zh-CN.md) | 在独立原型中验证的数据一致性问题 |
 
 ## Hello Web
 

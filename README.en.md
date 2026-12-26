@@ -26,18 +26,18 @@ The long-term goal is a general-purpose cloud platform where users can combine c
 
 Corriedale is a breed of sheep. The Japanese word *hitsujigumo* (羊雲) describes a sky dotted with small clouds that resemble a flock of sheep. That image inspired the idea of individual machines coming together to form one cloud.
 
-## Technical notes in Japanese
+## Technical notes
 
 These notes reflect the project as of December 25, 2026.
 
 | Document | Coverage |
 | --- | --- |
-| [Architecture](architecture.md) | Six Fabrics, execution rights, reservations, naming, and static hosting |
-| [Networking](network.md) | Connection candidates and fallback behavior across operating systems |
-| [Console and authenticated Wasm](console.md) | Resource reservations and HTTP responses before and after a restart |
-| [Platform tests](platforms.md) | macOS, WSL2, Windows, Fedora, and Gentoo build targets |
-| [Recovery measurements](recovery.md) | Time to restore HTTP responses after stopping an Agent |
-| [Execution rights and external writes](authority.md) | Consistency questions explored in isolated prototypes |
+| [Architecture](architecture.en.md) | Six Fabrics, execution rights, reservations, naming, and static hosting |
+| [Networking](network.en.md) | Connection candidates and fallback behavior across operating systems |
+| [Console and authenticated Wasm](console.en.md) | Resource reservations and HTTP responses before and after a restart |
+| [Platform tests](platforms.en.md) | macOS, WSL2, Windows, Fedora, and Gentoo build targets |
+| [Recovery measurements](recovery.en.md) | Time to restore HTTP responses after stopping an Agent |
+| [Execution rights and external writes](authority.en.md) | Consistency questions explored in isolated prototypes |
 
 ## Hello Web
 
