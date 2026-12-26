@@ -1,0 +1,48 @@
+# Corriedale Cloud
+
+[日本語](README.md) · **English** · [简体中文](README.zh-CN.md)
+
+Corriedale Cloud is an experimental distributed platform that lets people pool spare CPU capacity and memory from their PCs and servers. The goal of this independent project is to give people another way to run cloud services using machines they already own.
+
+**This repository contains design notes and test results.** The implementation and runtime images are private.
+
+## How it works
+
+Consider a numerical calculation submitted from a laptop and run on a home desktop.
+
+1. The desktop owner sets a limit on how much CPU capacity and memory to share.
+2. The user registers an application through the CLI or web console, specifying the program and its resource requirements.
+3. The Agent on an eligible machine claims the work, reserves capacity in its local ledger, and starts the program.
+
+The machine that registers an application can therefore differ from the one that runs it. The design groups responsibilities into six logical areas called Fabrics — Network, Resource, State, Workload, Event, and Security.
+
+## Current capabilities and plans
+
+The development build supports one-off compute jobs, web applications, and static site hosting. Execution options include OCI containers and WebAssembly (Wasm). Availability varies by operating system and build configuration.
+
+The long-term goal is a general-purpose cloud platform where users can combine compute, storage, and networking services, as they can with [OpenStack](https://www.openstack.org/). Potential services include CI/CD runners, high-performance computing (HPC), and distributed inference for large language models.
+
+## Behind the name
+
+Corriedale is a breed of sheep. The Japanese word *hitsujigumo* (羊雲) describes a sky dotted with small clouds that resemble a flock of sheep. That image inspired the idea of individual machines coming together to form one cloud.
+
+## Technical notes in Japanese
+
+These notes reflect the project as of December 25, 2026.
+
+| Document | Coverage |
+| --- | --- |
+| [Architecture](architecture.md) | Six Fabrics, execution rights, reservations, naming, and static hosting |
+| [Networking](network.md) | Connection candidates and fallback behavior across operating systems |
+| [Console and authenticated Wasm](console.md) | Resource reservations and HTTP responses before and after a restart |
+| [Platform tests](platforms.md) | macOS, WSL2, Windows, Fedora, and Gentoo build targets |
+| [Recovery measurements](recovery.md) | Time to restore HTTP responses after stopping an Agent |
+| [Execution rights and external writes](authority.md) | Consistency questions explored in isolated prototypes |
+
+## Hello Web
+
+The [sample Application manifest](hello-web.yaml) requests one OCI container, 100 mCPU, and 64 MiB of memory. It exposes HTTP on port 8080. The image reference is local to the development environment, so the manifest alone cannot start the application.
+
+## Test scope
+
+RC6 is an integration candidate under development. Each report identifies the version and environment tested. Use is limited to controlled test environments. Do not expose the management API to the internet or use the current build in production.
